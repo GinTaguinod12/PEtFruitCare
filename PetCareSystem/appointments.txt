@@ -1,0 +1,89 @@
+Scheduled Time: 12:00
+-------------------------
+Scheduled Time: 15:00
+-------------------------
+=== New Appointment ===
+Name: Fritz Niño
+Email: NiñoFernandez@gmail.com
+Pet Name: Sissy
+Pet Type: Cat
+Service Type: Grooming
+Grooming Services:
+- Haircut
+- Nail Trim
+Scheduled Date: 2025-05-25
+Scheduled Time: 16:00
+-------------------------
+Scheduled Time: 13:00
+-------------------------
+Scheduled Time: 10:00
+-------------------------
+Scheduled Time: 15:00
+-------------------------
+Scheduled Time: 12:00
+-------------------------
+Scheduled Time: 14:00
+-------------------------
+=== New Appointment ===
+Name: Ginziel Taguinod
+Email: ginzielTaguinod@gmail.com
+Pet Name: Fritz
+Pet Type: Dog
+Pet Breed: 
+Service Type: Grooming
+Grooming Services:
+- Bath
+- Ear Cleaning
+Scheduled Date: 2025-03-25
+Scheduled Time: 11:00
+-------------------------
+=== New Appointment ===
+Name: Ginziel Taguinod
+Email: ginzielTaguinod@gmail.com
+Pet Name: Fritz
+Pet Type: Dog
+Pet Breed: Shephard
+Service Type: Checkup
+Checkup Services:
+- Deworming
+- General Examination
+Scheduled Date: 2025-03-24
+Scheduled Time: 15:00
+-------------------------
+Scheduled Time: 18:00
+-------------------------
+Scheduled Time: null
+-------------------------
+Scheduled Time: 12:00
+-------------------------
+Scheduled Time: 16:00
+-------------------------
+=== New Appointment ===
+Name: Ginziel S.Taguinod
+Email: ginzieltaguinod@gmail.com
+Pet Name: Daisy
+Pet Type: Cat
+Pet Breed: Shih Tzu
+Service Type: Checkup
+Checkup Services:
+- Vaccination
+- Deworming
+- General Examination
+- Dental Check
+Scheduled Date: 2025-05-10
+Scheduled Time: 14:00
+-------------------------
+=== New Appointment ===
+Name: Ginziel Taguinod
+Email: ginzieltaguinod@gmail.com
+Pet Name: Brownie
+Pet Type: Cat
+Pet Breed: Aspin
+Service Type: Checkup
+Checkup Services:
+- Vaccination
+- Deworming
+- General Examination
+Scheduled Date: 2026/03/29
+Scheduled Time: 12:00
+-------------------------
